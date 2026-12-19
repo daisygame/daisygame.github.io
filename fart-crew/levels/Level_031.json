@@ -1336,6 +1336,20 @@
       "cameraPreset": 0
     },
     {
+      "chunkIndex": 9,
+      "prefabName": "Bumper_CornerBuoy",
+      "sNormalized": 0.3571,
+      "lateralOffset": -8.03,
+      "yawOffset": 0.0,
+      "speedScale": 0.628,
+      "phaseOffset": 0.05,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
       "chunkIndex": 10,
       "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.25,

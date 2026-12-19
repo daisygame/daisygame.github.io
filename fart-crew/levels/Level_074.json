@@ -1719,6 +1719,20 @@
   ],
   "traps": [
     {
+      "chunkIndex": 2,
+      "prefabName": "Hazard_TurtleMine_Large",
+      "sNormalized": 0.82,
+      "lateralOffset": 3.65,
+      "yawOffset": 0.0,
+      "speedScale": 0.767,
+      "phaseOffset": 1.45,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
       "chunkIndex": 4,
       "prefabName": "Hazard_TurtleMine_Large",
       "sNormalized": 0.5,
@@ -1785,6 +1799,34 @@
       "openHold": 2.96415376663208,
       "closedHold": 0.9602417349815369,
       "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 11,
+      "prefabName": "Hazard_SpikedCRing_Dynamic",
+      "sNormalized": 0.6667,
+      "lateralOffset": 0.0,
+      "yawOffset": 0.0,
+      "speedScale": 0.767,
+      "phaseOffset": 1.66,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": true,
+      "alignToSlope": false,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 13,
+      "prefabName": "Hazard_SpinningDisc_Dynamic",
+      "sNormalized": 0.7619,
+      "lateralOffset": 0.0,
+      "yawOffset": 0.0,
+      "speedScale": 0.767,
+      "phaseOffset": 0.34,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
     },
@@ -1930,6 +1972,20 @@
     },
     {
       "chunkIndex": 34,
+      "prefabName": "Hazard_TurtleMine",
+      "sNormalized": 0.18,
+      "lateralOffset": 5.05,
+      "yawOffset": 0.0,
+      "speedScale": 0.767,
+      "phaseOffset": 1.19,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 34,
       "prefabName": "Bumper_CornerBuoy",
       "sNormalized": 0.30000001192092896,
       "lateralOffset": -5.1428,
@@ -1938,6 +1994,20 @@
       "phaseOffset": 1.3017077445983887,
       "openHold": 2.96415376663208,
       "closedHold": 0.9602417349815369,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 34,
+      "prefabName": "Hazard_RiverBoulder",
+      "sNormalized": 0.8,
+      "lateralOffset": 5.17,
+      "yawOffset": 0.0,
+      "speedScale": 0.767,
+      "phaseOffset": 3.08,
+      "openHold": 3.1,
+      "closedHold": 0.9,
       "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
@@ -2023,6 +2093,20 @@
       "openHold": 2.96415376663208,
       "closedHold": 0.9602417349815369,
       "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 39,
+      "prefabName": "Hazard_RiverBoulder",
+      "sNormalized": 0.5714,
+      "lateralOffset": 3.77,
+      "yawOffset": 0.0,
+      "speedScale": 0.767,
+      "phaseOffset": 0.15,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
     }

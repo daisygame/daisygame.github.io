@@ -2734,6 +2734,20 @@
       "cameraPreset": 0
     },
     {
+      "chunkIndex": 4,
+      "prefabName": "Hazard_SnapSweepMallet_Dynamic",
+      "sNormalized": 0.75,
+      "lateralOffset": 0.0,
+      "yawOffset": 0.0,
+      "speedScale": 0.884,
+      "phaseOffset": 0.47,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": true,
+      "alignToSlope": false,
+      "cameraPreset": 0
+    },
+    {
       "chunkIndex": 6,
       "prefabName": "Hazard_WaterFanSweeper",
       "sNormalized": 0.5,
@@ -2856,6 +2870,20 @@
       "openHold": 2.7244975566864014,
       "closedHold": 1.028714895248413,
       "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 14,
+      "prefabName": "Hazard_TurtleMine_Large",
+      "sNormalized": 0.6786,
+      "lateralOffset": -6.0,
+      "yawOffset": 0.0,
+      "speedScale": 0.884,
+      "phaseOffset": 1.09,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
     },
@@ -3182,6 +3210,20 @@
       "cameraPreset": 0
     },
     {
+      "chunkIndex": 39,
+      "prefabName": "Hazard_TurtleMine",
+      "sNormalized": 0.82,
+      "lateralOffset": 2.52,
+      "yawOffset": 0.0,
+      "speedScale": 0.884,
+      "phaseOffset": 1.23,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
       "chunkIndex": 42,
       "prefabName": "Hazard_WaterFanSweeper",
       "sNormalized": 0.5,
@@ -3193,6 +3235,20 @@
       "closedHold": 1.028714895248413,
       "isLethal": true,
       "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 43,
+      "prefabName": "Hazard_SpikedCRing_Dynamic",
+      "sNormalized": 0.625,
+      "lateralOffset": 0.0,
+      "yawOffset": 0.0,
+      "speedScale": 0.884,
+      "phaseOffset": 0.38,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": true,
+      "alignToSlope": false,
       "cameraPreset": 0
     },
     {
@@ -3239,6 +3295,20 @@
     },
     {
       "chunkIndex": 46,
+      "prefabName": "Hazard_TurtleMine",
+      "sNormalized": 0.18,
+      "lateralOffset": -6.57,
+      "yawOffset": 0.0,
+      "speedScale": 0.884,
+      "phaseOffset": 0.57,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 46,
       "prefabName": "Hazard_WaterFanSweeper",
       "sNormalized": 0.5,
       "lateralOffset": 5.160999774932861,
@@ -3263,6 +3333,20 @@
       "closedHold": 1.028714895248413,
       "isLethal": false,
       "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 49,
+      "prefabName": "Hazard_SideSwingingHammer",
+      "sNormalized": 0.4071,
+      "lateralOffset": 0.0,
+      "yawOffset": 0.0,
+      "speedScale": 0.884,
+      "phaseOffset": 0.85,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": true,
+      "alignToSlope": false,
       "cameraPreset": 0
     },
     {
@@ -3333,6 +3417,20 @@
       "closedHold": 1.028714895248413,
       "isLethal": true,
       "alignToSlope": false,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 56,
+      "prefabName": "Hazard_SpinningDisc_Dynamic",
+      "sNormalized": 0.5,
+      "lateralOffset": 0.0,
+      "yawOffset": 0.0,
+      "speedScale": 0.884,
+      "phaseOffset": 3.0,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
       "cameraPreset": 0
     },
     {

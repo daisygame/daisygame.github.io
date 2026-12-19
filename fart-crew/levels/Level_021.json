@@ -1430,6 +1430,20 @@
       "cameraPreset": 0
     },
     {
+      "chunkIndex": 9,
+      "prefabName": "Bumper_SlalomPole",
+      "sNormalized": 0.82,
+      "lateralOffset": -4.85,
+      "yawOffset": 0.0,
+      "speedScale": 0.65,
+      "phaseOffset": 1.36,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
       "chunkIndex": 10,
       "prefabName": "Hazard_WallPistonPusher_Dynamic",
       "sNormalized": 0.30000001192092896,
@@ -1439,6 +1453,20 @@
       "phaseOffset": 1.4830729961395264,
       "openHold": 3.2055788040161133,
       "closedHold": 0.8912631869316101,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 10,
+      "prefabName": "Hazard_SpinningDisc_Dynamic",
+      "sNormalized": 0.6975,
+      "lateralOffset": 0.0,
+      "yawOffset": 0.0,
+      "speedScale": 0.65,
+      "phaseOffset": 2.46,
+      "openHold": 3.1,
+      "closedHold": 0.9,
       "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
@@ -1524,6 +1552,20 @@
       "openHold": 3.2056,
       "closedHold": 0.8913,
       "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 18,
+      "prefabName": "Bumper_SlalomPole",
+      "sNormalized": 0.5714,
+      "lateralOffset": -2.8,
+      "yawOffset": 0.0,
+      "speedScale": 0.65,
+      "phaseOffset": 2.28,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
     },
@@ -1664,6 +1706,20 @@
       "openHold": 3.2055788040161133,
       "closedHold": 0.8912631869316101,
       "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 29,
+      "prefabName": "Bumper_CornerBuoy",
+      "sNormalized": 0.82,
+      "lateralOffset": 1.99,
+      "yawOffset": 0.0,
+      "speedScale": 0.65,
+      "phaseOffset": 3.1,
+      "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
     }

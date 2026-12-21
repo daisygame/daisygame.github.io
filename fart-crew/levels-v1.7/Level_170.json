@@ -2528,20 +2528,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 18,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.5,
-      "lateralOffset": 5.639999866485596,
-      "yawOffset": 0.0,
-      "speedScale": 0.8681119680404663,
-      "phaseOffset": 0.0,
-      "openHold": 2.756828546524048,
-      "closedHold": 1.0194776058197021,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 19,
       "prefabName": "Hazard_TurtleMine_Large",
       "sNormalized": 0.30000001192092896,
@@ -2574,7 +2560,7 @@
       "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.30000001192092896,
       "lateralOffset": -3.3228,
-      "yawOffset": 0.0,
+      "yawOffset": 199.7,
       "speedScale": 0.8681119680404663,
       "phaseOffset": 1.725715160369873,
       "openHold": 2.756828546524048,
@@ -2677,20 +2663,6 @@
       "phaseOffset": 2.8,
       "openHold": 2.7829,
       "closedHold": 1.0159,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 25,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.7875,
-      "lateralOffset": -2.62,
-      "yawOffset": 0.0,
-      "speedScale": 0.867,
-      "phaseOffset": 2.82,
-      "openHold": 3.1,
-      "closedHold": 0.9,
       "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
@@ -3112,6 +3084,34 @@
       "openHold": 2.756828546524048,
       "closedHold": 1.0194776058197021,
       "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 56,
+      "prefabName": "Hazard_RiverBoulder_Large",
+      "sNormalized": 0.45,
+      "lateralOffset": -6.8,
+      "yawOffset": 74.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 56,
+      "prefabName": "Hazard_RiverBoulder_Large",
+      "sNormalized": 0.45,
+      "lateralOffset": 6.8,
+      "yawOffset": 243.3,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
     }

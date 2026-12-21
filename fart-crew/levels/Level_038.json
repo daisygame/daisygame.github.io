@@ -1518,6 +1518,34 @@
   ],
   "traps": [
     {
+      "chunkIndex": 2,
+      "prefabName": "Hazard_RiverBoulder_XXL",
+      "sNormalized": 0.45,
+      "lateralOffset": -8.74,
+      "yawOffset": 83.3,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 2,
+      "prefabName": "Hazard_RiverBoulder_XXL",
+      "sNormalized": 0.45,
+      "lateralOffset": 8.74,
+      "yawOffset": 236.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
       "chunkIndex": 3,
       "prefabName": "Hazard_SideSwingingHammer",
       "sNormalized": 0.5,
@@ -1585,20 +1613,6 @@
       "closedHold": 0.9,
       "isLethal": false,
       "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 9,
-      "prefabName": "Hazard_SpikedCRing_Dynamic",
-      "sNormalized": 0.6702,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.708,
-      "phaseOffset": 3.0,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": false,
       "cameraPreset": 0
     },
     {
@@ -1676,7 +1690,7 @@
       "prefabName": "Hazard_RiverBoulder",
       "sNormalized": 0.5,
       "lateralOffset": -0.549,
-      "yawOffset": 0.0,
+      "yawOffset": 38.2,
       "speedScale": 0.7083702087402344,
       "phaseOffset": 0.0,
       "openHold": 3.0857083797454834,
@@ -1823,6 +1837,20 @@
       "closedHold": 0.92551189661026,
       "isLethal": true,
       "alignToSlope": false,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 32,
+      "prefabName": "Bumper_SlalomPole",
+      "sNormalized": 0.78,
+      "lateralOffset": 7.64,
+      "yawOffset": 0.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
       "cameraPreset": 0
     },
     {

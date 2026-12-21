@@ -1078,13 +1078,41 @@
   "traps": [
     {
       "chunkIndex": 2,
+      "prefabName": "Bumper_CornerBuoy_Large",
+      "sNormalized": 0.3,
+      "lateralOffset": 5.79,
+      "yawOffset": 0.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 2,
       "prefabName": "Hazard_RiverBoulder",
       "sNormalized": 0.75,
       "lateralOffset": -2.44,
-      "yawOffset": 0.0,
+      "yawOffset": 336.0,
       "speedScale": 0.65,
       "phaseOffset": 2.66,
       "openHold": 3.1,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 3,
+      "prefabName": "Hazard_RiverBoulder_Large",
+      "sNormalized": 0.28,
+      "lateralOffset": 4.59,
+      "yawOffset": 29.9,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
       "closedHold": 0.9,
       "isLethal": false,
       "alignToSlope": true,
@@ -1172,20 +1200,6 @@
       "closedHold": 0.9,
       "isLethal": false,
       "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 12,
-      "prefabName": "Hazard_PendulumRoller",
-      "sNormalized": 0.5,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.6497894525527954,
-      "phaseOffset": 0.4200003147125244,
-      "openHold": 3.206315755844116,
-      "closedHold": 0.8910526633262634,
-      "isLethal": true,
-      "alignToSlope": false,
       "cameraPreset": 0
     },
     {

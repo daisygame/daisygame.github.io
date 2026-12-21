@@ -1616,20 +1616,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 9,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.3571,
-      "lateralOffset": -3.59,
-      "yawOffset": 0.0,
-      "speedScale": 0.684,
-      "phaseOffset": 0.75,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 10,
       "prefabName": "Hazard_WallPistonPusher_Dynamic",
       "sNormalized": 0.5,
@@ -1659,6 +1645,34 @@
     },
     {
       "chunkIndex": 12,
+      "prefabName": "Bumper_CornerBuoy_Large",
+      "sNormalized": 0.2,
+      "lateralOffset": -10.63,
+      "yawOffset": 0.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 12,
+      "prefabName": "Hazard_RiverBoulder_XL",
+      "sNormalized": 0.38,
+      "lateralOffset": -8.23,
+      "yawOffset": 165.3,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 12,
       "prefabName": "Hazard_WaterSpikeRoller_Dynamic",
       "sNormalized": 0.5,
       "lateralOffset": 0.0,
@@ -1672,6 +1686,20 @@
       "cameraPreset": 0
     },
     {
+      "chunkIndex": 12,
+      "prefabName": "Bumper_CornerBuoy_Large",
+      "sNormalized": 0.8,
+      "lateralOffset": -10.63,
+      "yawOffset": 0.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
       "chunkIndex": 13,
       "prefabName": "Hazard_WaterFanSweeper",
       "sNormalized": 0.5,
@@ -1681,6 +1709,20 @@
       "phaseOffset": 4.535714149475098,
       "openHold": 3.1359472274780273,
       "closedHold": 0.9111579060554504,
+      "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 14,
+      "prefabName": "Hazard_SpikeBar_Small",
+      "sNormalized": 0.48,
+      "lateralOffset": 1.6,
+      "yawOffset": 90.0,
+      "speedScale": 0.74,
+      "phaseOffset": 4.02,
+      "openHold": 2.4,
+      "closedHold": 0.9,
       "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
@@ -1701,6 +1743,20 @@
     },
     {
       "chunkIndex": 15,
+      "prefabName": "Bumper_CornerBuoy_Large",
+      "sNormalized": 0.24,
+      "lateralOffset": 10.53,
+      "yawOffset": 0.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 15,
       "prefabName": "Hazard_WaterSpikeRoller_Dynamic",
       "sNormalized": 0.5,
       "lateralOffset": 0.0,
@@ -1714,11 +1770,39 @@
       "cameraPreset": 0
     },
     {
+      "chunkIndex": 15,
+      "prefabName": "Hazard_RiverBoulder_Large",
+      "sNormalized": 0.74,
+      "lateralOffset": 9.13,
+      "yawOffset": 67.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 16,
+      "prefabName": "Bumper_CornerBuoy_Large",
+      "sNormalized": 0.22,
+      "lateralOffset": -10.23,
+      "yawOffset": 0.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
       "chunkIndex": 16,
       "prefabName": "Hazard_RiverBoulder_XL",
       "sNormalized": 0.25,
       "lateralOffset": 6.746999740600586,
-      "yawOffset": 0.0,
+      "yawOffset": 254.2,
       "speedScale": 0.6839684247970581,
       "phaseOffset": 0.0,
       "openHold": 3.1359472274780273,
@@ -1742,9 +1826,9 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 19,
+      "chunkIndex": 20,
       "prefabName": "Bumper_CornerBuoy_Large",
-      "sNormalized": 0.3643,
+      "sNormalized": 0.3429,
       "lateralOffset": 6.54,
       "yawOffset": 0.0,
       "speedScale": 0.684,

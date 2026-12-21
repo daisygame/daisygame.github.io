@@ -2680,6 +2680,34 @@
   ],
   "traps": [
     {
+      "chunkIndex": 2,
+      "prefabName": "Hazard_RiverBoulder_Large",
+      "sNormalized": 0.45,
+      "lateralOffset": -6.8,
+      "yawOffset": 64.1,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 2,
+      "prefabName": "Hazard_RiverBoulder_Large",
+      "sNormalized": 0.45,
+      "lateralOffset": 6.8,
+      "yawOffset": 205.5,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
       "chunkIndex": 3,
       "prefabName": "Bumper_CornerBuoy_Large",
       "sNormalized": 0.5,
@@ -2974,20 +3002,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 28,
-      "prefabName": "Hazard_SpikedCRing_Dynamic",
-      "sNormalized": 0.8036,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.814,
-      "phaseOffset": 1.55,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 29,
       "prefabName": "Hazard_SpikedCRing_Dynamic",
       "sNormalized": 0.5,
@@ -3060,7 +3074,7 @@
     {
       "chunkIndex": 35,
       "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.5,
+      "sNormalized": 0.15,
       "lateralOffset": -3.8,
       "yawOffset": 0.0,
       "speedScale": 0.8129,
@@ -3110,20 +3124,6 @@
       "openHold": 3.1,
       "closedHold": 0.9,
       "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 42,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.7202,
-      "lateralOffset": -1.85,
-      "yawOffset": 0.0,
-      "speedScale": 0.814,
-      "phaseOffset": 2.8,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
     },
@@ -3293,20 +3293,6 @@
       "closedHold": 0.9870273470878601,
       "isLethal": true,
       "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 52,
-      "prefabName": "Hazard_SideSwingingHammer",
-      "sNormalized": 0.8036,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.814,
-      "phaseOffset": 2.67,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": false,
       "cameraPreset": 0
     },
     {

@@ -2485,7 +2485,7 @@
       "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.75,
       "lateralOffset": 3.17,
-      "yawOffset": 0.0,
+      "yawOffset": 225.9,
       "speedScale": 0.888,
       "phaseOffset": 0.26,
       "openHold": 3.1,
@@ -2663,20 +2663,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 18,
-      "prefabName": "Hazard_SpinningDisc_Dynamic",
-      "sNormalized": 0.5341,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.888,
-      "phaseOffset": 2.42,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 19,
       "prefabName": "Bumper_CornerBuoy",
       "sNormalized": 0.5,
@@ -2735,7 +2721,7 @@
     {
       "chunkIndex": 22,
       "prefabName": "Bumper_SlalomPole",
-      "sNormalized": 0.3,
+      "sNormalized": 0.4821,
       "lateralOffset": 1.95,
       "yawOffset": 0.0,
       "speedScale": 0.8877,
@@ -2817,20 +2803,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 26,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.8429,
-      "lateralOffset": -3.8,
-      "yawOffset": 0.0,
-      "speedScale": 0.8877,
-      "phaseOffset": 2.5,
-      "openHold": 2.7165,
-      "closedHold": 1.031,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 27,
       "prefabName": "Hazard_SwingingGate",
       "sNormalized": 0.5,
@@ -2903,7 +2875,7 @@
     {
       "chunkIndex": 31,
       "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.5,
+      "sNormalized": 0.15,
       "lateralOffset": 3.8,
       "yawOffset": 0.0,
       "speedScale": 0.8877,
@@ -2943,9 +2915,9 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 37,
+      "chunkIndex": 38,
       "prefabName": "Bumper_SlalomPole",
-      "sNormalized": 0.5704,
+      "sNormalized": 0.3429,
       "lateralOffset": 3.12,
       "yawOffset": 0.0,
       "speedScale": 0.888,

@@ -1349,34 +1349,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 10,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.3601,
-      "lateralOffset": -1.85,
-      "yawOffset": 0.0,
-      "speedScale": 0.687,
-      "phaseOffset": 1.89,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 10,
-      "prefabName": "Hazard_SpikedCRing_Dynamic",
-      "sNormalized": 0.7917,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.687,
-      "phaseOffset": 1.45,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 12,
       "prefabName": "Hazard_TurtleMine",
       "sNormalized": 0.5,
@@ -1447,20 +1419,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 19,
-      "prefabName": "Hazard_SpikedCRing_Dynamic",
-      "sNormalized": 0.5,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.6868221759796143,
-      "phaseOffset": 5.0,
-      "openHold": 3.1300718784332275,
-      "closedHold": 0.9128366112709045,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 20,
       "prefabName": "Bumper_CornerBuoy",
       "sNormalized": 0.375,
@@ -1514,34 +1472,6 @@
       "closedHold": 0.9,
       "isLethal": true,
       "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 23,
-      "prefabName": "Hazard_SideSwingingHammer",
-      "sNormalized": 0.4243,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.687,
-      "phaseOffset": 2.9,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 23,
-      "prefabName": "Hazard_SideSwingingHammer",
-      "sNormalized": 0.625,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.687,
-      "phaseOffset": 2.35,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": false,
       "cameraPreset": 0
     },
     {
@@ -1605,7 +1535,7 @@
       "prefabName": "Hazard_RiverBoulder",
       "sNormalized": 0.5714,
       "lateralOffset": 3.06,
-      "yawOffset": 0.0,
+      "yawOffset": 166.5,
       "speedScale": 0.687,
       "phaseOffset": 1.28,
       "openHold": 3.1,

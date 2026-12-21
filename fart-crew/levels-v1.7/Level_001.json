@@ -695,7 +695,7 @@
       "prefabName": "Hazard_RiverBoulder",
       "sNormalized": 0.5,
       "lateralOffset": 1.224,
-      "yawOffset": 0.0,
+      "yawOffset": 165.1,
       "speedScale": 0.6071999669075012,
       "phaseOffset": 0.0,
       "openHold": 3.2939999103546143,
@@ -747,20 +747,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 9,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.5,
-      "lateralOffset": -5.930000305175781,
-      "yawOffset": 0.0,
-      "speedScale": 0.6071999669075012,
-      "phaseOffset": 0.0,
-      "openHold": 3.2939999103546143,
-      "closedHold": 0.8659999966621399,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 11,
       "prefabName": "Hazard_SideSwingingHammer",
       "sNormalized": 0.5,
@@ -779,7 +765,7 @@
       "prefabName": "Hazard_RiverBoulder",
       "sNormalized": 0.5,
       "lateralOffset": -1.45,
-      "yawOffset": 0.0,
+      "yawOffset": 35.0,
       "speedScale": 0.6071999669075012,
       "phaseOffset": 0.0,
       "openHold": 3.2939999103546143,

@@ -2004,20 +2004,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 13,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.6786,
-      "lateralOffset": -1.85,
-      "yawOffset": 0.0,
-      "speedScale": 0.745,
-      "phaseOffset": 0.75,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 14,
       "prefabName": "Hazard_SnapSweepMallet_Dynamic",
       "sNormalized": 0.5,
@@ -2172,20 +2158,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 29,
-      "prefabName": "Hazard_SideSwingingHammer",
-      "sNormalized": 0.4011,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.745,
-      "phaseOffset": 0.53,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 31,
       "prefabName": "Hazard_WaterSwingingHammer_Dynamic",
       "sNormalized": 0.5,
@@ -2277,20 +2249,6 @@
       "yawOffset": 0.0,
       "speedScale": 0.745,
       "phaseOffset": 3.1,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 39,
-      "prefabName": "Hazard_SnapSweepMallet_Dynamic",
-      "sNormalized": 0.7869,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.745,
-      "phaseOffset": 2.16,
       "openHold": 3.1,
       "closedHold": 0.9,
       "isLethal": true,

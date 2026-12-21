@@ -1836,20 +1836,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 11,
-      "prefabName": "Hazard_SideSwingingHammer",
-      "sNormalized": 0.6875,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.74,
-      "phaseOffset": 0.52,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 12,
       "prefabName": "Hazard_WaterSpikeRoller_Dynamic",
       "sNormalized": 0.5,
@@ -1945,20 +1931,6 @@
       "closedHold": 0.9440348744392395,
       "isLethal": false,
       "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 16,
-      "prefabName": "Hazard_SideSwingingHammer",
-      "sNormalized": 0.485,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.74,
-      "phaseOffset": 1.42,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": false,
       "cameraPreset": 0
     },
     {

@@ -2484,7 +2484,7 @@
       "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.6453,
       "lateralOffset": -3.34,
-      "yawOffset": 0.0,
+      "yawOffset": 27.0,
       "speedScale": 0.903,
       "phaseOffset": 2.27,
       "openHold": 3.1,
@@ -2494,9 +2494,23 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 4,
+      "chunkIndex": 3,
+      "prefabName": "Bumper_CornerBuoy_Large",
+      "sNormalized": 0.3,
+      "lateralOffset": -5.68,
+      "yawOffset": 0.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 3,
       "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.2907,
+      "sNormalized": 0.7514,
       "lateralOffset": -2.55,
       "yawOffset": 0.0,
       "speedScale": 0.903,
@@ -2631,20 +2645,6 @@
       "closedHold": 1.04,
       "isLethal": true,
       "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 11,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.82,
-      "lateralOffset": -3.07,
-      "yawOffset": 0.0,
-      "speedScale": 0.903,
-      "phaseOffset": 2.92,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
       "cameraPreset": 0
     },
     {
@@ -2872,20 +2872,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 24,
-      "prefabName": "Hazard_SwingingArchCrusher_Dynamic",
-      "sNormalized": 0.5,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.902999997138977,
-      "phaseOffset": 0.8493614196777344,
-      "openHold": 2.68500018119812,
-      "closedHold": 1.0399999618530273,
-      "isLethal": true,
-      "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 25,
       "prefabName": "Hazard_OverheadSuspendedSpinner",
       "sNormalized": 0.5,
@@ -3002,7 +2988,7 @@
       "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.4057,
       "lateralOffset": -1.31,
-      "yawOffset": 0.0,
+      "yawOffset": 149.0,
       "speedScale": 0.903,
       "phaseOffset": 0.05,
       "openHold": 3.1,

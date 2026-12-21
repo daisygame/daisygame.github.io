@@ -2624,34 +2624,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 13,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.6671,
-      "lateralOffset": 3.15,
-      "yawOffset": 0.0,
-      "speedScale": 0.863,
-      "phaseOffset": 1.42,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 14,
-      "prefabName": "Bumper_CornerBuoy_Large",
-      "sNormalized": 0.3,
-      "lateralOffset": -1.95,
-      "yawOffset": 0.0,
-      "speedScale": 0.8634,
-      "phaseOffset": 0.38,
-      "openHold": 2.7666,
-      "closedHold": 1.0167,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 14,
       "prefabName": "Bumper_CornerBuoy",
       "sNormalized": 0.72,
@@ -2816,20 +2788,6 @@
       "openHold": 2.766555070877075,
       "closedHold": 1.0166984796524048,
       "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 20,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.485,
-      "lateralOffset": 2.47,
-      "yawOffset": 0.0,
-      "speedScale": 0.863,
-      "phaseOffset": 0.6,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
     },
@@ -3002,6 +2960,20 @@
       "cameraPreset": 0
     },
     {
+      "chunkIndex": 32,
+      "prefabName": "Bumper_CornerBuoy_Large",
+      "sNormalized": 0.3,
+      "lateralOffset": -5.79,
+      "yawOffset": 0.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
       "chunkIndex": 36,
       "prefabName": "Bumper_CornerBuoy",
       "sNormalized": 0.5,
@@ -3151,34 +3123,6 @@
       "phaseOffset": 0.0,
       "openHold": 2.766555070877075,
       "closedHold": 1.0166984796524048,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 45,
-      "prefabName": "Bumper_CornerBuoy_Large",
-      "sNormalized": 0.7286,
-      "lateralOffset": -3.18,
-      "yawOffset": 0.0,
-      "speedScale": 0.863,
-      "phaseOffset": 2.9,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 46,
-      "prefabName": "Bumper_CornerBuoy_Large",
-      "sNormalized": 0.3,
-      "lateralOffset": -1.95,
-      "yawOffset": 0.0,
-      "speedScale": 0.8634,
-      "phaseOffset": 0.8,
-      "openHold": 2.7666,
-      "closedHold": 1.0167,
       "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0

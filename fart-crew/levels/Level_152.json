@@ -3098,20 +3098,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 50,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.82,
-      "lateralOffset": -6.45,
-      "yawOffset": 0.0,
-      "speedScale": 0.803,
-      "phaseOffset": 1.1,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 51,
       "prefabName": "Hazard_SpinningDisc_Dynamic",
       "sNormalized": 0.46,

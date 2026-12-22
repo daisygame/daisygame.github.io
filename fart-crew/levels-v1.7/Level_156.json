@@ -3330,9 +3330,9 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 42,
+      "chunkIndex": 43,
       "prefabName": "Hazard_SpikedCRing_Dynamic",
-      "sNormalized": 0.5643,
+      "sNormalized": 0.15,
       "lateralOffset": 0.0,
       "yawOffset": 0.0,
       "speedScale": 0.7494,

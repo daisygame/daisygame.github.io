@@ -2797,9 +2797,9 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 28,
+      "chunkIndex": 29,
       "prefabName": "Bumper_CornerBuoy_Large",
-      "sNormalized": 0.78,
+      "sNormalized": 0.3514,
       "lateralOffset": -7.64,
       "yawOffset": 0.0,
       "speedScale": 1.0,

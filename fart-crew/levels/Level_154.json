@@ -2521,20 +2521,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 17,
-      "prefabName": "Hazard_SpikeBar_Small",
-      "sNormalized": 0.72,
-      "lateralOffset": 6.4896,
-      "yawOffset": 0.0,
-      "speedScale": 0.8461,
-      "phaseOffset": 2.74,
-      "openHold": 2.8021,
-      "closedHold": 1.0066,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 18,
       "prefabName": "Hazard_WallPistonPusher_Dynamic",
       "sNormalized": 0.5,

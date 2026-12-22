@@ -1817,9 +1817,9 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 15,
+      "chunkIndex": 14,
       "prefabName": "Hazard_RiverBoulder_Large",
-      "sNormalized": 0.28,
+      "sNormalized": 0.7086,
       "lateralOffset": 6.34,
       "yawOffset": 182.5,
       "speedScale": 1.0,

@@ -1593,20 +1593,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 21,
-      "prefabName": "Hazard_RiverBoulder_Large",
-      "sNormalized": 0.76,
-      "lateralOffset": 9.03,
-      "yawOffset": 188.3,
-      "speedScale": 1.0,
-      "phaseOffset": 0.0,
-      "openHold": 2.4,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 22,
       "prefabName": "Hazard_WallPistonPusher_Dynamic",
       "sNormalized": 0.5,
@@ -1616,6 +1602,20 @@
       "phaseOffset": 2.84,
       "openHold": 2.9237,
       "closedHold": 0.9718,
+      "isLethal": false,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 22,
+      "prefabName": "Hazard_RiverBoulder_Large",
+      "sNormalized": 0.85,
+      "lateralOffset": 9.03,
+      "yawOffset": 188.3,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
       "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0

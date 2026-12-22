@@ -1544,20 +1544,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 10,
-      "prefabName": "Hazard_SpikeBar_Small",
-      "sNormalized": 0.48,
-      "lateralOffset": -1.6,
-      "yawOffset": 90.0,
-      "speedScale": 0.86,
-      "phaseOffset": 5.21,
-      "openHold": 2.4,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 11,
       "prefabName": "Hazard_WaterFanSweeper",
       "sNormalized": 0.5,

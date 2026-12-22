@@ -1395,20 +1395,6 @@
     },
     {
       "chunkIndex": 14,
-      "prefabName": "Hazard_SpikeBar_Small",
-      "sNormalized": 0.48,
-      "lateralOffset": -1.6,
-      "yawOffset": 90.0,
-      "speedScale": 0.74,
-      "phaseOffset": 1.12,
-      "openHold": 2.4,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 14,
       "prefabName": "Hazard_SpikeBar_Medium",
       "sNormalized": 0.5,
       "lateralOffset": 6.974499225616455,
@@ -1417,6 +1403,20 @@
       "phaseOffset": 2.0,
       "openHold": 3.1654210090637207,
       "closedHold": 0.9027368426322937,
+      "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 15,
+      "prefabName": "Hazard_SpikeBar_Small",
+      "sNormalized": 0.15,
+      "lateralOffset": -1.6,
+      "yawOffset": 90.0,
+      "speedScale": 0.74,
+      "phaseOffset": 1.12,
+      "openHold": 2.4,
+      "closedHold": 0.9,
       "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0

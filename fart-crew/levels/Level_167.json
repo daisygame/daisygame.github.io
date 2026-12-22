@@ -3114,20 +3114,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 16,
-      "prefabName": "Hazard_SpikeBar_Small",
-      "sNormalized": 0.72,
-      "lateralOffset": -6.4896,
-      "yawOffset": 0.0,
-      "speedScale": 0.8177,
-      "phaseOffset": 1.84,
-      "openHold": 2.8607,
-      "closedHold": 0.9898,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 17,
       "prefabName": "Hazard_WallPistonPusher_Dynamic",
       "sNormalized": 0.5,
@@ -3368,7 +3354,7 @@
     {
       "chunkIndex": 25,
       "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.18,
+      "sNormalized": 0.15,
       "lateralOffset": 6.87,
       "yawOffset": 0.0,
       "speedScale": 0.818,

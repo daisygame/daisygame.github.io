@@ -964,20 +964,6 @@
     },
     {
       "chunkIndex": 10,
-      "prefabName": "Bumper_CornerBuoy_Large",
-      "sNormalized": 0.24,
-      "lateralOffset": 10.53,
-      "yawOffset": 0.0,
-      "speedScale": 1.0,
-      "phaseOffset": 0.0,
-      "openHold": 2.4,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 10,
       "prefabName": "Hazard_SpikeBar_Small",
       "sNormalized": 0.5,
       "lateralOffset": -6.4896,
@@ -987,6 +973,20 @@
       "openHold": 3.252,
       "closedHold": 0.878,
       "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 10,
+      "prefabName": "Bumper_CornerBuoy_Large",
+      "sNormalized": 0.8114,
+      "lateralOffset": 10.53,
+      "yawOffset": 0.0,
+      "speedScale": 1.0,
+      "phaseOffset": 0.0,
+      "openHold": 2.4,
+      "closedHold": 0.9,
+      "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
     },

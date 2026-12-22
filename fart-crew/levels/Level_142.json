@@ -2852,9 +2852,9 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 22,
+      "chunkIndex": 21,
       "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.18,
+      "sNormalized": 0.85,
       "lateralOffset": 5.17,
       "yawOffset": 0.0,
       "speedScale": 0.794,

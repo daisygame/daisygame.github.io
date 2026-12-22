@@ -1696,6 +1696,20 @@
     },
     {
       "chunkIndex": 5,
+      "prefabName": "Hazard_TurtleMine",
+      "sNormalized": 0.4343,
+      "lateralOffset": 6.4896,
+      "yawOffset": 0.0,
+      "speedScale": 0.687,
+      "phaseOffset": 1.36,
+      "openHold": 3.1297,
+      "closedHold": 0.9129,
+      "isLethal": true,
+      "alignToSlope": true,
+      "cameraPreset": 0
+    },
+    {
+      "chunkIndex": 5,
       "prefabName": "Hazard_SpinningDisc_Dynamic",
       "sNormalized": 0.46,
       "lateralOffset": -7.18,
@@ -1705,20 +1719,6 @@
       "openHold": 2.4,
       "closedHold": 0.9,
       "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 5,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.72,
-      "lateralOffset": 6.4896,
-      "yawOffset": 0.0,
-      "speedScale": 0.687,
-      "phaseOffset": 1.36,
-      "openHold": 3.1297,
-      "closedHold": 0.9129,
-      "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
     },

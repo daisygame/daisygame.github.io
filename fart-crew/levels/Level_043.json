@@ -1813,20 +1813,6 @@
     },
     {
       "chunkIndex": 21,
-      "prefabName": "Hazard_RiverBoulder_XL",
-      "sNormalized": 0.25,
-      "lateralOffset": 7.533499717712402,
-      "yawOffset": 100.1,
-      "speedScale": 0.7140141129493713,
-      "phaseOffset": 0.0,
-      "openHold": 3.0740885734558105,
-      "closedHold": 0.9288318157196045,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 21,
       "prefabName": "Hazard_SpikeBar_Medium",
       "sNormalized": 0.48,
       "lateralOffset": -1.6,

@@ -1742,20 +1742,6 @@
     },
     {
       "chunkIndex": 18,
-      "prefabName": "Hazard_SpikeBar_Small",
-      "sNormalized": 0.48,
-      "lateralOffset": -1.6,
-      "yawOffset": 90.0,
-      "speedScale": 0.86,
-      "phaseOffset": 4.75,
-      "openHold": 2.4,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 18,
       "prefabName": "Hazard_SpikeBar_Medium",
       "sNormalized": 0.5,
       "lateralOffset": 6.974499225616455,

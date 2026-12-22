@@ -2328,7 +2328,7 @@
     {
       "chunkIndex": 29,
       "prefabName": "Hazard_SpinningDisc_Dynamic",
-      "sNormalized": 0.72,
+      "sNormalized": 0.5771,
       "lateralOffset": 6.4896,
       "yawOffset": 0.0,
       "speedScale": 0.681,

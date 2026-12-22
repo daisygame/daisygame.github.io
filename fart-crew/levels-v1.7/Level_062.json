@@ -2067,9 +2067,9 @@
     },
     {
       "chunkIndex": 14,
-      "prefabName": "Hazard_RiverBoulder_XL",
+      "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.45,
-      "lateralOffset": -7.76,
+      "lateralOffset": -7.84,
       "yawOffset": 81.1,
       "speedScale": 1.0,
       "phaseOffset": 0.0,
@@ -2081,9 +2081,9 @@
     },
     {
       "chunkIndex": 14,
-      "prefabName": "Hazard_RiverBoulder_XL",
+      "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.45,
-      "lateralOffset": 7.76,
+      "lateralOffset": 7.84,
       "yawOffset": 243.6,
       "speedScale": 1.0,
       "phaseOffset": 0.0,

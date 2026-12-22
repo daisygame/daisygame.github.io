@@ -1841,9 +1841,9 @@
   "traps": [
     {
       "chunkIndex": 2,
-      "prefabName": "Hazard_RiverBoulder_XXL",
+      "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.45,
-      "lateralOffset": -8.74,
+      "lateralOffset": -6.34,
       "yawOffset": 83.5,
       "speedScale": 1.0,
       "phaseOffset": 0.0,
@@ -1855,9 +1855,9 @@
     },
     {
       "chunkIndex": 2,
-      "prefabName": "Hazard_RiverBoulder_XXL",
+      "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.45,
-      "lateralOffset": 8.74,
+      "lateralOffset": 6.34,
       "yawOffset": 254.1,
       "speedScale": 1.0,
       "phaseOffset": 0.0,

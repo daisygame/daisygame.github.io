@@ -1560,9 +1560,9 @@
   "traps": [
     {
       "chunkIndex": 2,
-      "prefabName": "Hazard_RiverBoulder_XXL",
+      "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.45,
-      "lateralOffset": -8.74,
+      "lateralOffset": -6.34,
       "yawOffset": 21.6,
       "speedScale": 1.0,
       "phaseOffset": 0.0,
@@ -1574,9 +1574,9 @@
     },
     {
       "chunkIndex": 2,
-      "prefabName": "Hazard_RiverBoulder_XXL",
+      "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.45,
-      "lateralOffset": 8.74,
+      "lateralOffset": 6.34,
       "yawOffset": 178.3,
       "speedScale": 1.0,
       "phaseOffset": 0.0,
@@ -1681,20 +1681,6 @@
       "openHold": 2.4,
       "closedHold": 0.9,
       "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 16,
-      "prefabName": "Hazard_WaterFanSweeper",
-      "sNormalized": 0.5,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.692736804485321,
-      "phaseOffset": 6.412852764129639,
-      "openHold": 3.1178946495056152,
-      "closedHold": 0.9163157939910889,
-      "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
     },

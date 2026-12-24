@@ -2090,20 +2090,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 17,
-      "prefabName": "Bumper_CornerBuoy_Large",
-      "sNormalized": 0.82,
-      "lateralOffset": 2.13,
-      "yawOffset": 0.0,
-      "speedScale": 0.781,
-      "phaseOffset": 0.2,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 19,
       "prefabName": "Hazard_WaterSpikeRoller_Dynamic",
       "sNormalized": 0.25,

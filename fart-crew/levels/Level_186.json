@@ -3157,20 +3157,6 @@
     },
     {
       "chunkIndex": 17,
-      "prefabName": "Bumper_SlalomPole",
-      "sNormalized": 0.3964,
-      "lateralOffset": 0.04,
-      "yawOffset": 0.0,
-      "speedScale": 0.778,
-      "phaseOffset": 0.54,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 17,
       "prefabName": "Hazard_RiverBoulder_XL",
       "sNormalized": 0.5,
       "lateralOffset": -6.746999740600586,

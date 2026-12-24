@@ -2904,7 +2904,7 @@
     },
     {
       "chunkIndex": 45,
-      "prefabName": "Hazard_RiverBoulder_XXL",
+      "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.5,
       "lateralOffset": -6.096999645233154,
       "yawOffset": 219.3,

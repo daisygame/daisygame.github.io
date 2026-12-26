@@ -2879,20 +2879,6 @@
     },
     {
       "chunkIndex": 25,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.8437402248382568,
-      "phaseOffset": 2.0000009536743164,
-      "openHold": 2.8070054054260254,
-      "closedHold": 1.005141258239746,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 25,
       "prefabName": "Hazard_SpikedCRing_Dynamic",
       "sNormalized": 0.82,
       "lateralOffset": 0.0,
@@ -3228,20 +3214,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 52,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.5,
-      "lateralOffset": -5.22599983215332,
-      "yawOffset": 0.0,
-      "speedScale": 0.8437402248382568,
-      "phaseOffset": 0.0,
-      "openHold": 2.8070054054260254,
-      "closedHold": 1.005141258239746,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 53,
       "prefabName": "Hazard_PendulumRoller",
       "sNormalized": 0.5,
@@ -3273,7 +3245,7 @@
       "chunkIndex": 55,
       "prefabName": "Hazard_TurtleMine_Large",
       "sNormalized": 0.5,
-      "lateralOffset": 0.0,
+      "lateralOffset": 4.915,
       "yawOffset": 0.0,
       "speedScale": 0.8437402248382568,
       "phaseOffset": 0.6666679382324219,

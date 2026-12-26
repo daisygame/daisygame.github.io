@@ -2252,20 +2252,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 24,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.6667,
-      "lateralOffset": -1.85,
-      "yawOffset": 0.0,
-      "speedScale": 0.757,
-      "phaseOffset": 1.24,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 26,
       "prefabName": "Hazard_SpikedCRing_Dynamic",
       "sNormalized": 0.5,
@@ -2387,20 +2373,6 @@
       "phaseOffset": 0.0,
       "openHold": 2.9855284690856934,
       "closedHold": 0.9541347026824951,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 37,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.8179,
-      "lateralOffset": 5.53,
-      "yawOffset": 0.0,
-      "speedScale": 0.757,
-      "phaseOffset": 2.72,
-      "openHold": 3.1,
-      "closedHold": 0.9,
       "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0

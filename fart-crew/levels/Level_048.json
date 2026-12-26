@@ -2129,20 +2129,6 @@
     },
     {
       "chunkIndex": 18,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.25,
-      "lateralOffset": -0.298,
-      "yawOffset": 0.0,
-      "speedScale": 0.719532310962677,
-      "phaseOffset": 0.0,
-      "openHold": 3.062727451324463,
-      "closedHold": 0.9320778250694275,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 18,
       "prefabName": "Hazard_OverheadSpikedCrusher",
       "sNormalized": 0.550000011920929,
       "lateralOffset": 0.0,

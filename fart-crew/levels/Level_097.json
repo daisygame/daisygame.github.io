@@ -2556,20 +2556,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 17,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.550000011920929,
-      "lateralOffset": 7.988499641418457,
-      "yawOffset": 0.0,
-      "speedScale": 0.749896764755249,
-      "phaseOffset": 0.0,
-      "openHold": 3.0002124309539795,
-      "closedHold": 0.9499392509460449,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 18,
       "prefabName": "Hazard_RiverBoulder_XL",
       "sNormalized": 0.25,
@@ -2615,7 +2601,7 @@
       "chunkIndex": 23,
       "prefabName": "Hazard_TurtleMine",
       "sNormalized": 0.2679,
-      "lateralOffset": -1.54,
+      "lateralOffset": -3.85,
       "yawOffset": 0.0,
       "speedScale": 0.75,
       "phaseOffset": 1.46,
@@ -2677,20 +2663,6 @@
       "phaseOffset": 0.0,
       "openHold": 3.0002124309539795,
       "closedHold": 0.9499392509460449,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 28,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.725,
-      "lateralOffset": -1.85,
-      "yawOffset": 0.0,
-      "speedScale": 0.75,
-      "phaseOffset": 0.29,
-      "openHold": 3.1,
-      "closedHold": 0.9,
       "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0

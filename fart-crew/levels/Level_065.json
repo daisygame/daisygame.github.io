@@ -2297,20 +2297,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 10,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.18,
-      "lateralOffset": -1.85,
-      "yawOffset": 0.0,
-      "speedScale": 0.765,
-      "phaseOffset": 2.39,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 13,
       "prefabName": "Bumper_SlalomPole",
       "sNormalized": 0.3,

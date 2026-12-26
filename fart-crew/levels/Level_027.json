@@ -1268,20 +1268,6 @@
     },
     {
       "chunkIndex": 4,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.18,
-      "lateralOffset": 2.52,
-      "yawOffset": 0.0,
-      "speedScale": 0.675,
-      "phaseOffset": 0.1,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 4,
       "prefabName": "Hazard_WaterSpikeRoller_Dynamic",
       "sNormalized": 0.5,
       "lateralOffset": 0.0,
@@ -1388,20 +1374,6 @@
       "phaseOffset": 0.0,
       "openHold": 2.4,
       "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 11,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": -9.139999389648438,
-      "yawOffset": 0.0,
-      "speedScale": 0.6746895909309387,
-      "phaseOffset": 0.0,
-      "openHold": 3.155050754547119,
-      "closedHold": 0.9056997299194336,
       "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0

@@ -3110,34 +3110,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 54,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.3,
-      "lateralOffset": 2.332,
-      "yawOffset": 0.0,
-      "speedScale": 0.903,
-      "phaseOffset": 0.12,
-      "openHold": 2.685,
-      "closedHold": 1.04,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 54,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.72,
-      "lateralOffset": -2.31,
-      "yawOffset": 0.0,
-      "speedScale": 0.903,
-      "phaseOffset": 1.12,
-      "openHold": 2.685,
-      "closedHold": 1.04,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 55,
       "prefabName": "Hazard_TurtleMine",
       "sNormalized": 0.30000001192092896,

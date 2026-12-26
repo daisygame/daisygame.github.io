@@ -1518,20 +1518,6 @@
   ],
   "traps": [
     {
-      "chunkIndex": 2,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.5,
-      "lateralOffset": 1.859,
-      "yawOffset": 0.0,
-      "speedScale": 0.684,
-      "phaseOffset": 1.4,
-      "openHold": 3.1359,
-      "closedHold": 0.9112,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 4,
       "prefabName": "Bumper_SlalomPole",
       "sNormalized": 0.25,
@@ -1547,20 +1533,6 @@
     },
     {
       "chunkIndex": 5,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.18,
-      "lateralOffset": -1.83,
-      "yawOffset": 0.0,
-      "speedScale": 0.684,
-      "phaseOffset": 0.01,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 5,
       "prefabName": "Hazard_SpikeBar_Medium",
       "sNormalized": 0.5,
       "lateralOffset": -1.5800001621246338,
@@ -1570,20 +1542,6 @@
       "openHold": 3.1359472274780273,
       "closedHold": 0.9111579060554504,
       "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 5,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.7698,
-      "lateralOffset": -1.84,
-      "yawOffset": 0.0,
-      "speedScale": 0.684,
-      "phaseOffset": 3.1,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
     },
@@ -1645,20 +1603,6 @@
     },
     {
       "chunkIndex": 12,
-      "prefabName": "Bumper_SlalomPole",
-      "sNormalized": 0.2,
-      "lateralOffset": -10.63,
-      "yawOffset": 0.0,
-      "speedScale": 1.0,
-      "phaseOffset": 0.0,
-      "openHold": 2.4,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 12,
       "prefabName": "Hazard_RiverBoulder_XL",
       "sNormalized": 0.38,
       "lateralOffset": -8.23,
@@ -1686,20 +1630,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 12,
-      "prefabName": "Bumper_SlalomPole",
-      "sNormalized": 0.8,
-      "lateralOffset": -10.63,
-      "yawOffset": 0.0,
-      "speedScale": 1.0,
-      "phaseOffset": 0.0,
-      "openHold": 2.4,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 13,
       "prefabName": "Hazard_WaterFanSweeper",
       "sNormalized": 0.5,
@@ -1709,20 +1639,6 @@
       "phaseOffset": 4.535714149475098,
       "openHold": 3.1359472274780273,
       "closedHold": 0.9111579060554504,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 14,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.5,
-      "lateralOffset": -6.4896,
-      "yawOffset": 0.0,
-      "speedScale": 0.684,
-      "phaseOffset": 0.38,
-      "openHold": 3.1359,
-      "closedHold": 0.9112,
       "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
@@ -1743,20 +1659,6 @@
     },
     {
       "chunkIndex": 15,
-      "prefabName": "Bumper_SlalomPole",
-      "sNormalized": 0.24,
-      "lateralOffset": 10.53,
-      "yawOffset": 0.0,
-      "speedScale": 1.0,
-      "phaseOffset": 0.0,
-      "openHold": 2.4,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 15,
       "prefabName": "Hazard_WaterSpikeRoller_Dynamic",
       "sNormalized": 0.5,
       "lateralOffset": 0.0,
@@ -1767,20 +1669,6 @@
       "closedHold": 0.9111579060554504,
       "isLethal": true,
       "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 15,
-      "prefabName": "Hazard_RiverBoulder_Large",
-      "sNormalized": 0.74,
-      "lateralOffset": 9.13,
-      "yawOffset": 67.0,
-      "speedScale": 1.0,
-      "phaseOffset": 0.0,
-      "openHold": 2.4,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
       "cameraPreset": 0
     },
     {
@@ -1886,20 +1774,6 @@
       "prefabName": "Hazard_SnapSweepMallet_Dynamic",
       "sNormalized": 0.7200000286102295,
       "lateralOffset": -6.29,
-      "yawOffset": 0.0,
-      "speedScale": 0.6839684247970581,
-      "phaseOffset": 0.0,
-      "openHold": 3.1359472274780273,
-      "closedHold": 0.9111579060554504,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 25,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": 2.9509999752044678,
       "yawOffset": 0.0,
       "speedScale": 0.6839684247970581,
       "phaseOffset": 0.0,

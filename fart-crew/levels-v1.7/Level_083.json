@@ -2055,20 +2055,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 6,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.7200000286102295,
-      "lateralOffset": -5.039999961853027,
-      "yawOffset": 0.0,
-      "speedScale": 0.7562090158462524,
-      "phaseOffset": 0.0,
-      "openHold": 2.9872167110443115,
-      "closedHold": 0.9536523222923279,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 7,
       "prefabName": "Hazard_OverheadSuspendedSpinner",
       "sNormalized": 0.5,
@@ -2086,7 +2072,7 @@
       "chunkIndex": 8,
       "prefabName": "Hazard_TurtleMine_Large",
       "sNormalized": 0.5,
-      "lateralOffset": 0.0,
+      "lateralOffset": -3.235,
       "yawOffset": 0.0,
       "speedScale": 0.7562090158462524,
       "phaseOffset": 0.0,
@@ -2126,20 +2112,6 @@
     },
     {
       "chunkIndex": 14,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.3,
-      "lateralOffset": -0.231,
-      "yawOffset": 0.0,
-      "speedScale": 0.7562,
-      "phaseOffset": 0.38,
-      "openHold": 2.9872,
-      "closedHold": 0.9537,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 14,
       "prefabName": "Hazard_SpinningDisc_Dynamic",
       "sNormalized": 0.72,
       "lateralOffset": 4.0,
@@ -2167,20 +2139,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 15,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.7200000286102295,
-      "lateralOffset": 0.063,
-      "yawOffset": 0.0,
-      "speedScale": 0.7562090158462524,
-      "phaseOffset": 0.0,
-      "openHold": 2.9872167110443115,
-      "closedHold": 0.9536523222923279,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 16,
       "prefabName": "Hazard_RiverBoulder",
       "sNormalized": 0.25,
@@ -2191,20 +2149,6 @@
       "openHold": 2.9872167110443115,
       "closedHold": 0.9536523222923279,
       "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 16,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.72,
-      "lateralOffset": -4.2796,
-      "yawOffset": 0.0,
-      "speedScale": 0.7562,
-      "phaseOffset": 1.84,
-      "openHold": 2.9872,
-      "closedHold": 0.9537,
-      "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
     },
@@ -2247,20 +2191,6 @@
       "openHold": 2.4,
       "closedHold": 0.9,
       "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 19,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.719,
-      "lateralOffset": -4.04,
-      "yawOffset": 0.0,
-      "speedScale": 0.756,
-      "phaseOffset": 0.41,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
     },
@@ -2503,34 +2433,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 41,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.2,
-      "lateralOffset": -2.13,
-      "yawOffset": 0.0,
-      "speedScale": 0.756,
-      "phaseOffset": 2.77,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 43,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.3,
-      "lateralOffset": 2.142,
-      "yawOffset": 0.0,
-      "speedScale": 0.7562,
-      "phaseOffset": 1.14,
-      "openHold": 2.9872,
-      "closedHold": 0.9537,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 43,
       "prefabName": "Hazard_SpikeBar_Medium",
       "sNormalized": 0.72,
@@ -2590,7 +2492,7 @@
       "chunkIndex": 46,
       "prefabName": "Hazard_TurtleMine",
       "sNormalized": 0.7200000286102295,
-      "lateralOffset": -1.376,
+      "lateralOffset": -4.022,
       "yawOffset": 0.0,
       "speedScale": 0.7562090158462524,
       "phaseOffset": 0.0,

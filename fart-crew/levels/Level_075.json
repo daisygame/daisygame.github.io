@@ -2186,7 +2186,7 @@
       "chunkIndex": 23,
       "prefabName": "Hazard_TurtleMine_Large",
       "sNormalized": 0.5,
-      "lateralOffset": 0.0,
+      "lateralOffset": -3.235,
       "yawOffset": 0.0,
       "speedScale": 0.7752392888069153,
       "phaseOffset": 4.489128112792969,

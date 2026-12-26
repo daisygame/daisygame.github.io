@@ -1644,20 +1644,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 12,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": 2.690000057220459,
-      "yawOffset": 0.0,
-      "speedScale": 0.7083702087402344,
-      "phaseOffset": 0.0,
-      "openHold": 3.0857083797454834,
-      "closedHold": 0.92551189661026,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 13,
       "prefabName": "Hazard_PendulumRoller",
       "sNormalized": 0.5,
@@ -1732,20 +1718,6 @@
       "prefabName": "Hazard_TurtleMine",
       "sNormalized": 0.5,
       "lateralOffset": 2.690000057220459,
-      "yawOffset": 0.0,
-      "speedScale": 0.7083702087402344,
-      "phaseOffset": 0.0,
-      "openHold": 3.0857083797454834,
-      "closedHold": 0.92551189661026,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 25,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": -2.690000057220459,
       "yawOffset": 0.0,
       "speedScale": 0.7083702087402344,
       "phaseOffset": 0.0,

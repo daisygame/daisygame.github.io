@@ -1751,7 +1751,7 @@
       "chunkIndex": 4,
       "prefabName": "Hazard_TurtleMine",
       "sNormalized": 0.7966,
-      "lateralOffset": 1.57,
+      "lateralOffset": -3.235,
       "yawOffset": 0.0,
       "speedScale": 0.736,
       "phaseOffset": 2.58,
@@ -1832,34 +1832,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 7,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.82,
-      "lateralOffset": 2.33,
-      "yawOffset": 0.0,
-      "speedScale": 0.736,
-      "phaseOffset": 0.49,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 8,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.7355798482894897,
-      "phaseOffset": 0.9867172241210938,
-      "openHold": 3.029688596725464,
-      "closedHold": 0.9415175318717957,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 8,
       "prefabName": "Hazard_RiverBoulder",
       "sNormalized": 0.82,
@@ -1888,20 +1860,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 10,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.7200000286102295,
-      "lateralOffset": -5.039999961853027,
-      "yawOffset": 0.0,
-      "speedScale": 0.7355798482894897,
-      "phaseOffset": 0.0,
-      "openHold": 3.029688596725464,
-      "closedHold": 0.9415175318717957,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 11,
       "prefabName": "Hazard_PendulumRoller",
       "sNormalized": 0.30000001192092896,
@@ -1913,20 +1871,6 @@
       "closedHold": 0.9415175318717957,
       "isLethal": true,
       "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 11,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.7722,
-      "lateralOffset": -2.82,
-      "yawOffset": 0.0,
-      "speedScale": 0.736,
-      "phaseOffset": 1.19,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
       "cameraPreset": 0
     },
     {

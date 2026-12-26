@@ -2678,20 +2678,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 16,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.7200000286102295,
-      "lateralOffset": -5.22599983215332,
-      "yawOffset": 0.0,
-      "speedScale": 0.7399069666862488,
-      "phaseOffset": 0.0,
-      "openHold": 3.020779848098755,
-      "closedHold": 0.9440628886222839,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 17,
       "prefabName": "Hazard_SkyFanSweeper_Large",
       "sNormalized": 0.5,
@@ -2720,24 +2706,10 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 20,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.7200000286102295,
-      "lateralOffset": -5.039999961853027,
-      "yawOffset": 0.0,
-      "speedScale": 0.7399069666862488,
-      "phaseOffset": 0.0,
-      "openHold": 3.020779848098755,
-      "closedHold": 0.9440628886222839,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 21,
       "prefabName": "Hazard_TurtleMine_Large",
       "sNormalized": 0.5,
-      "lateralOffset": 0.0,
+      "lateralOffset": 3.235,
       "yawOffset": 0.0,
       "speedScale": 0.7399069666862488,
       "phaseOffset": 5.0,
@@ -2916,20 +2888,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 34,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.7200000286102295,
-      "lateralOffset": 8.539999961853027,
-      "yawOffset": 0.0,
-      "speedScale": 0.7399069666862488,
-      "phaseOffset": 0.0,
-      "openHold": 3.020779848098755,
-      "closedHold": 0.9440628886222839,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 37,
       "prefabName": "Hazard_SpinningDisc_Dynamic",
       "sNormalized": 0.5,
@@ -2982,20 +2940,6 @@
       "openHold": 3.020779848098755,
       "closedHold": 0.9440628886222839,
       "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 39,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.7200000286102295,
-      "lateralOffset": -8.539999961853027,
-      "yawOffset": 0.0,
-      "speedScale": 0.7399069666862488,
-      "phaseOffset": 0.0,
-      "openHold": 3.020779848098755,
-      "closedHold": 0.9440628886222839,
-      "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
     },
@@ -3071,20 +3015,6 @@
     },
     {
       "chunkIndex": 45,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.25,
-      "lateralOffset": 12.789999961853027,
-      "yawOffset": 0.0,
-      "speedScale": 0.7399069666862488,
-      "phaseOffset": 0.0,
-      "openHold": 3.020779848098755,
-      "closedHold": 0.9440628886222839,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 45,
       "prefabName": "Hazard_RiverBoulder_XL",
       "sNormalized": 0.72,
       "lateralOffset": -9.54,
@@ -3141,20 +3071,6 @@
     },
     {
       "chunkIndex": 50,
-      "prefabName": "Bumper_SlalomPole",
-      "sNormalized": 0.2,
-      "lateralOffset": -11.78,
-      "yawOffset": 0.0,
-      "speedScale": 1.0,
-      "phaseOffset": 0.0,
-      "openHold": 2.4,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 50,
       "prefabName": "Hazard_RiverBoulder_XL",
       "sNormalized": 0.38,
       "lateralOffset": 9.38,
@@ -3206,20 +3122,6 @@
       "openHold": 3.020779848098755,
       "closedHold": 0.9440628886222839,
       "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 52,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.72,
-      "lateralOffset": 0.992,
-      "yawOffset": 0.0,
-      "speedScale": 0.7399,
-      "phaseOffset": 1.94,
-      "openHold": 3.0208,
-      "closedHold": 0.9441,
-      "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
     },

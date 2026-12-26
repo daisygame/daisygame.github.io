@@ -773,20 +773,6 @@
       "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 13,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.5,
-      "lateralOffset": 1.006,
-      "yawOffset": 0.0,
-      "speedScale": 0.6071999669075012,
-      "phaseOffset": 0.0,
-      "openHold": 3.2939999103546143,
-      "closedHold": 0.8659999966621399,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
     }
   ],
   "cameraZones": [],

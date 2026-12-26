@@ -852,20 +852,6 @@
     },
     {
       "chunkIndex": 4,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.18,
-      "lateralOffset": -4.97,
-      "yawOffset": 0.0,
-      "speedScale": 0.63,
-      "phaseOffset": 0.54,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 4,
       "prefabName": "Hazard_RiverBoulder_Large",
       "sNormalized": 0.5,
       "lateralOffset": 4.309499740600586,
@@ -963,34 +949,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 10,
-      "prefabName": "Bumper_SlalomPole",
-      "sNormalized": 0.82,
-      "lateralOffset": -4.52,
-      "yawOffset": 0.0,
-      "speedScale": 0.63,
-      "phaseOffset": 0.07,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 11,
-      "prefabName": "Bumper_CornerBuoy",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": 9.139999389648438,
-      "yawOffset": 0.0,
-      "speedScale": 0.6276000142097473,
-      "phaseOffset": 0.0,
-      "openHold": 3.251999855041504,
-      "closedHold": 0.878000020980835,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 11,
       "prefabName": "Bumper_SlalomPole",
       "sNormalized": 0.82,
@@ -1014,20 +972,6 @@
       "phaseOffset": 0.56,
       "openHold": 3.1,
       "closedHold": 0.9,
-      "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 14,
-      "prefabName": "Bumper_SlalomPole",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": 4.738499641418457,
-      "yawOffset": 0.0,
-      "speedScale": 0.6276000142097473,
-      "phaseOffset": 0.0,
-      "openHold": 3.251999855041504,
-      "closedHold": 0.878000020980835,
       "isLethal": false,
       "alignToSlope": true,
       "cameraPreset": 0

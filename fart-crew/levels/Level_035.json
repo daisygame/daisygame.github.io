@@ -1849,20 +1849,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 17,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.574,
-      "lateralOffset": -1.73,
-      "yawOffset": 0.0,
-      "speedScale": 0.732,
-      "phaseOffset": 0.92,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 19,
       "prefabName": "Hazard_SpikedCRing_Dynamic",
       "sNormalized": 0.82,

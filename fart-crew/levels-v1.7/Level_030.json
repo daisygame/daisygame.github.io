@@ -1890,20 +1890,6 @@
     },
     {
       "chunkIndex": 16,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.25,
-      "lateralOffset": 12.789999961853027,
-      "yawOffset": 0.0,
-      "speedScale": 0.7261133790016174,
-      "phaseOffset": 0.0,
-      "openHold": 3.0491783618927,
-      "closedHold": 0.9359490275382996,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 16,
       "prefabName": "Hazard_SpikeBar_Small",
       "sNormalized": 0.48,
       "lateralOffset": -1.6,
@@ -1998,20 +1984,6 @@
       "closedHold": 0.9359490275382996,
       "isLethal": true,
       "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 25,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.2637,
-      "lateralOffset": -1.85,
-      "yawOffset": 0.0,
-      "speedScale": 0.724,
-      "phaseOffset": 1.25,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
       "cameraPreset": 0
     },
     {

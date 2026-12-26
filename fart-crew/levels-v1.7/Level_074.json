@@ -1748,20 +1748,6 @@
     },
     {
       "chunkIndex": 4,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.5,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.7674109935760498,
-      "phaseOffset": 2.0,
-      "openHold": 2.96415376663208,
-      "closedHold": 0.9602417349815369,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 4,
       "prefabName": "Bumper_CornerBuoy_Large",
       "sNormalized": 0.78,
       "lateralOffset": -7.64,

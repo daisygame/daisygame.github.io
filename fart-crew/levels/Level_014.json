@@ -1481,7 +1481,7 @@
       "chunkIndex": 2,
       "prefabName": "Hazard_TurtleMine",
       "sNormalized": 0.75,
-      "lateralOffset": -1.66,
+      "lateralOffset": 4.075,
       "yawOffset": 0.0,
       "speedScale": 0.664,
       "phaseOffset": 0.87,
@@ -1632,20 +1632,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 19,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": 2.690000057220459,
-      "yawOffset": 0.0,
-      "speedScale": 0.664105236530304,
-      "phaseOffset": 0.0,
-      "openHold": 3.176841974258423,
-      "closedHold": 0.8994736671447754,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 20,
       "prefabName": "Hazard_SideSwingingHammer",
       "sNormalized": 0.4875,
@@ -1660,20 +1646,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 21,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": 2.690000057220459,
-      "yawOffset": 0.0,
-      "speedScale": 0.664105236530304,
-      "phaseOffset": 0.0,
-      "openHold": 3.176841974258423,
-      "closedHold": 0.8994736671447754,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 22,
       "prefabName": "Hazard_SpikedCRing_Dynamic",
       "sNormalized": 0.5,
@@ -1681,20 +1653,6 @@
       "yawOffset": 0.0,
       "speedScale": 0.664105236530304,
       "phaseOffset": 1.0,
-      "openHold": 3.176841974258423,
-      "closedHold": 0.8994736671447754,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 23,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.5,
-      "lateralOffset": 2.690000057220459,
-      "yawOffset": 0.0,
-      "speedScale": 0.664105236530304,
-      "phaseOffset": 0.0,
       "openHold": 3.176841974258423,
       "closedHold": 0.8994736671447754,
       "isLethal": true,

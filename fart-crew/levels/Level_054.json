@@ -1484,20 +1484,6 @@
     },
     {
       "chunkIndex": 7,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": 0.0,
-      "yawOffset": 0.0,
-      "speedScale": 0.7464293241500854,
-      "phaseOffset": 5.333333492279053,
-      "openHold": 3.0073513984680176,
-      "closedHold": 0.947899580001831,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 7,
       "prefabName": "Bumper_SlalomPole",
       "sNormalized": 0.82,
       "lateralOffset": -1.67,
@@ -1564,20 +1550,6 @@
       "closedHold": 0.947899580001831,
       "isLethal": true,
       "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 12,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.7957,
-      "lateralOffset": 4.51,
-      "yawOffset": 0.0,
-      "speedScale": 0.746,
-      "phaseOffset": 0.92,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
       "cameraPreset": 0
     },
     {
@@ -1688,20 +1660,6 @@
       "phaseOffset": 2.0907721519470215,
       "openHold": 3.0073513984680176,
       "closedHold": 0.947899580001831,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 22,
-      "prefabName": "Hazard_TurtleMine_Large",
-      "sNormalized": 0.7686,
-      "lateralOffset": -5.15,
-      "yawOffset": 0.0,
-      "speedScale": 0.746,
-      "phaseOffset": 0.99,
-      "openHold": 3.1,
-      "closedHold": 0.9,
       "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
@@ -1829,20 +1787,6 @@
       "openHold": 2.4,
       "closedHold": 0.9,
       "isLethal": false,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 31,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.18,
-      "lateralOffset": -3.95,
-      "yawOffset": 0.0,
-      "speedScale": 0.746,
-      "phaseOffset": 1.37,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
       "alignToSlope": true,
       "cameraPreset": 0
     },

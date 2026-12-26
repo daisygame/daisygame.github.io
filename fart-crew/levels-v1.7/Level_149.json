@@ -2522,20 +2522,6 @@
       "cameraPreset": 0
     },
     {
-      "chunkIndex": 5,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.775,
-      "lateralOffset": 1.85,
-      "yawOffset": 0.0,
-      "speedScale": 0.841,
-      "phaseOffset": 0.54,
-      "openHold": 3.1,
-      "closedHold": 0.9,
-      "isLethal": true,
-      "alignToSlope": true,
-      "cameraPreset": 0
-    },
-    {
       "chunkIndex": 6,
       "prefabName": "Hazard_SideSwingingHammer",
       "sNormalized": 0.5,
@@ -2715,20 +2701,6 @@
       "closedHold": 0.9,
       "isLethal": true,
       "alignToSlope": false,
-      "cameraPreset": 0
-    },
-    {
-      "chunkIndex": 25,
-      "prefabName": "Hazard_TurtleMine",
-      "sNormalized": 0.30000001192092896,
-      "lateralOffset": 2.690000057220459,
-      "yawOffset": 0.0,
-      "speedScale": 0.8413760662078857,
-      "phaseOffset": 0.0,
-      "openHold": 2.811872720718384,
-      "closedHold": 1.0037505626678467,
-      "isLethal": true,
-      "alignToSlope": true,
       "cameraPreset": 0
     },
     {
@@ -3183,7 +3155,7 @@
       "chunkIndex": 58,
       "prefabName": "Hazard_TurtleMine_Large",
       "sNormalized": 0.5714,
-      "lateralOffset": -1.6,
+      "lateralOffset": -3.715,
       "yawOffset": 0.0,
       "speedScale": 0.841,
       "phaseOffset": 2.33,
